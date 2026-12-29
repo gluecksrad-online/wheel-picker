@@ -1,0 +1,31 @@
+{
+    "authors": [
+        {
+            "homepage": "https://xn--glcksrad-online-0vb.de/",
+            "name": "Glücksrad Online"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "GluecksradOnline\\WheelPicker\\": "src/"
+        }
+    },
+    "description": "Weighted random wheel picker for PHP: spin a virtual wheel, remove winners between rounds, and reproduce draws with a seed.",
+    "homepage": "https://xn--glcksrad-online-0vb.de/",
+    "keywords": [
+        "random",
+        "wheel",
+        "picker",
+        "weighted",
+        "raffle",
+        "gluecksrad",
+        "zufall",
+        "auslosen"
+    ],
+    "license": "MIT",
+    "name": "gluecksrad-online/wheel-picker",
+    "require": {
+        "php": ">=8.0"
+    },
+    "type": "library"
+}
